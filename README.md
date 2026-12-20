@@ -92,11 +92,10 @@ I work on the full data workflow: cleaning and exploring data, building and eval
 
 ---
 
-### 📈 GitHub stats
+### 📈 Most used languages
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Abishekmoorthy&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abishekmoorthy&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Top languages" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abishekmoorthy&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Top languages" />
 </p>
 
 <p align="center">
